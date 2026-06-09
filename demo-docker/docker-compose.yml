@@ -1,0 +1,10 @@
+services:
+  detect-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - detect-data:/app/data
+
+volumes:
+  detect-data:
